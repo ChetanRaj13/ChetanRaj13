@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Chetan Raj 👋
 
-<!--
-**ChetanRaj13/ChetanRaj13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Data Analytics student at TISS Mumbai  
+📊 Interested in data analysis, machine learning, and sustainability  
+🛠 Tools: Python, Pandas, NumPy, SQL, Tableau, R, Power BI  
 
-Here are some ideas to get you started:
+## 📌 Featured Projects
+- 🔍 Credit Card Fraud Detection  
+  👉 https://github.com/ChetanRaj13/Credit-Card-Fraud-Detection
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Connect with Me
+- LinkedIn: https://www.linkedin.com/in/chetan-raj-data-analyst/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
+- Email: rajchetan6386@gmail.com
